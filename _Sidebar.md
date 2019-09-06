@@ -1,0 +1,43 @@
+[**HOME**](../../SkycoinProject/wiki) » [**SKYMINER**](./)
+
+***
+**Official Skyminer**\
+[Setup Guide](./setup-guide)\
+[Wiring](./wiring)
+***
+**DIY Skyminer**\
+Raspberry Pi
+***
+**Installation, Setup & Backup**\
+[Skywire Installation](./skywire-installation)\
+[Networking Guide (official router)](./networking-guide-(official-router))\
+[Public Key Backup](./backup-public-keys)\
+[Systemd Service](./systemd-service)
+***
+**Infrastructure**\
+[Authentication](./authentication)\
+[Whitelisting](./whitelisting) 
+***
+**Usage**\
+[Manager Web Interface](./manager-web-interface)\
+[Online Status Verification](./online-status-verification)\
+[SSH](./ssh)\
+[SOCKS5 Proxy](./socks5-proxy)
+***
+**Scripts**\
+[Auto-Restart Node](./auto-restart-node)\
+[Auto-Restart Node App](./auto-restart-node-app)\
+[Auto-Restart when offline](./auto-restart-when-offline)\
+[Auto-PowerOff](./auto-power-off)\
+[Change startup delay](./change-startup-delay)
+***
+**Tutorials**\
+SBC WiFi Hotspot\
+HTTP Proxy Service with Skywire VPN\
+Tunnel exit node traffic through VPN\
+Connecting Skynodes to your own OpenVPN Server\
+Change DNS of official images
+***
+[**Cheatsheet**](./cheatsheet)
+***
+[**Social Networks**](./#social-networks)
