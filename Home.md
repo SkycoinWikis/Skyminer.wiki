@@ -1,4 +1,4 @@
-![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
+![Skyminer](../../Images/blob/master/headers/skywire.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » **SKYMINER**
 
 # Skyminer
