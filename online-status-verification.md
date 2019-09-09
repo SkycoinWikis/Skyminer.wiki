@@ -9,6 +9,7 @@
 * [Introduction](#introduction)
 * [Verification](#verification)
 * [Convenience](#convenience)
+  + [WingCommander (Telegram Bot)](#Wing-Commander)
 * [Troubleshooting](#troubleshooting)
 
 ### Introduction
