@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**SKYMINER**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYMINER**](./)
 
 ***
 **Official Skyminer**\
