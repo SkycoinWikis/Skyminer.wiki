@@ -32,11 +32,11 @@ Raspberry Pi
 [Change startup delay](./change-startup-delay)
 ***
 **Tutorials**\
-SBC WiFi Hotspot\
-HTTP Proxy Service with Skywire VPN\
-Tunnel exit node traffic through VPN\
-Connecting Skynodes to your own OpenVPN Server\
-Change DNS of official images
+[SBC WiFi Hotspot](./sbc-wifi-hotspot)\
+[HTTP Proxy Service with Skywire VPN](./http-proxy-service-with-skywire-vpn)\
+[Tunnel exit node traffic through VPN](./tunnel-exit-node-traffic-through-vpn)\
+[Connecting Skynodes to your own OpenVPN Server](./connecting-skynodes-to-your-own-openvpn-server)\
+[Change DNS of official images](./change-dns-of-official-images)
 ***
 [**Cheatsheet**](./cheatsheet)
 ***
