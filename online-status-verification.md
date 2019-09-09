@@ -8,7 +8,11 @@
 ## Table of Contents
 * [Introduction](#introduction)
 * [Verification](#verification)
+  + [Manager Web-Interface](#manager-web-interface)
+  + [Discovery](#discovery)
 * [Convenience](#convenience)
+  + [Skywire Whitelisting System](#skywire-whitelisting-system)
+  + [Skywirenc.com](#skywirenccom)
   + [WingCommander (Telegram Bot)](#Wing-Commander)
 * [Troubleshooting](#troubleshooting)
 
