@@ -10,7 +10,7 @@ Raspberry Pi
 ***
 **Skyminer OS**\
 Skyflash\
-Skybian\
+Skybian
 *** 
 **Installation, Setup & Backup**\
 [Skywire Installation](./skywire-installation)\
