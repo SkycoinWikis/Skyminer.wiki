@@ -44,7 +44,7 @@ Next, please click on the node in the list which you want to verify if it is con
 Now please click on 'Settings' (marked in blue in the picture above) to ensure that you are connected to the correct discovery server:
 ![node_discovery.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/node_discovery.png)
 
-You need to be connected to ```discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68``` to generate uptime relevant to the testnet rewards.
+You need to be connected to ```discovery.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243``` to generate uptime relevant to the testnet rewards.
 
 These are the steps inside the manager to ensure that the settings on the node itself are correct. The next section will describe how to proceed with actually verifying the connection based on the data from the discovery server.
 
@@ -65,7 +65,7 @@ Next, please click on the node in the list which you want to verify if it is con
 Now please click on 'Settings' (marked in blue in the picture above) to ensure that you are connected to the correct discovery server:
 ![node_discovery_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/discovery.png)
 
-You need to be connected to ```discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68``` to generate uptime relevant to the testnet rewards.
+You need to be connected to ```discovery.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243``` to generate uptime relevant to the testnet rewards.
 
 These are the steps inside the manager to ensure that the settings on the node itself are correct. The next section will describe how to proceed with actually verifying the connection based on the data from the discovery server.
 
@@ -75,7 +75,7 @@ These are the steps inside the manager to ensure that the settings on the node i
 First, you need to copy the public key (marked by the red rectangle) which you want to verify from the manager web-interface:
 ![node_copypaste_pkey.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/node_copypaste_pkey.png)
 
-Open another browser tab and visit http://discovery.skycoin.net:8001:
+Open another browser tab and visit http://discovery.skycoin.com:8001:
 ![discovery_folded.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/discovery_folded.png)
 
 Click on the small 'Show Nodes' (blue rectangle in the picture above) to unfold the list:
