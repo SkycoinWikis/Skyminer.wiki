@@ -6,7 +6,9 @@
 [Wiring](./wiring)
 ***
 **DIY Skyminer**\
-Raspberry Pi
+Raspberry Pi\
+Windows
+macOS
 ***
 **Skyminer OS**\
 Skyflash\
