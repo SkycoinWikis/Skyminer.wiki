@@ -8,6 +8,10 @@
 **DIY Skyminer**\
 Raspberry Pi
 ***
+**Skyminer OS**\
+Skyflash\
+Skybian\
+*** 
 **Installation, Setup & Backup**\
 [Skywire Installation](./skywire-installation)\
 [Networking Guide (official router)](./networking-guide-(official-router))\
