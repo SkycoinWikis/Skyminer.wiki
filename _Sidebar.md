@@ -7,7 +7,7 @@
 ***
 **DIY Skyminer**\
 Raspberry Pi\
-Windows
+Windows\
 macOS
 ***
 **Skyminer OS**\
