@@ -46,4 +46,9 @@ Skybian
 ***
 [**Cheatsheet**](./cheatsheet)
 ***
+**Support**\
+[Telegram](https://t.me/SkycoinTechSupport)\
+[Support Page](https://store.skycoin.com/pages/support)\
+[Email Support](mailto:support@skycoin.com)
+***
 [**Social Networks**](./#social-networks)
