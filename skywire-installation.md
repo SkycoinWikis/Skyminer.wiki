@@ -54,7 +54,7 @@ Skybian is our custom OS built upon Armbian and comes with Skywire and its depen
 
 Skyflash is our custom flashing & configuration software for adjusting the Skybian image to your needs - it will enable you to use any IP ranges you need and flash the built images on your micro sd cards.
 
-You can find the user guide and installation instructions for Skyflash in the [Skyflash User Guide](). Skyflash manages the download of Skybian, you do not have to manually download it manually!
+You can find the user guide and installation instructions for Skyflash in the [Skyflash User Guide](../../Skywire/wiki/skyflash). Skyflash manages the download of Skybian, you do not have to manually download it manually!
 
 ## Installation using Skyflash and Skybian
 **This is the preferred way to install Skywire on official Skyminers.**
@@ -76,7 +76,7 @@ After flashing please make sure that Skybian is connected to the currently activ
 **Once the configuration & flashing of Skybian using Skyflash is done you have two options:**
 * Option 1: connect only the manager and nodes 1-6 to the Skyminer router and use the 8th port for your computer/laptop.
    - By choosing option 1 you won't be able to view all 8 nodes in the manager since one LAN port of the Skyminer router will be used for your computer/laptop to connect to it. You are advised to setup the port-forwarding rules immediately after you're done with this guide.
-* Option 2: use the [networking guide](./Networking-guide-(-official-router-)) to prepare your router to enable access from within your home network via port-forwarding rules.
+* Option 2: use the [networking guide](./Networking-guide-(official-router)) to prepare your router to enable access from within your home network via port-forwarding rules.
 
 **This section will cover the setup choosing option 1.**
 
@@ -96,15 +96,15 @@ When all the 8 LAN LEDs on Skyminer router are lighted up, all the nodes have bo
 Now you can unplug the Ethernet cable of a non-manager node (Orange Pi Prime with Skybian node image) and connect your computer/laptop to the vacant port in order to manage your nodes in the browser.
 
 #### Next steps:
-* Verification that your nodes are online using [this guide](.online-status-verification).
-* Setup the port-forwarding rules by using the [networking guide](./Networking-guide-(-official-router-)). It was written for the official Skyminer but you can use it as guidance since the port-forwarding rules specified are universal to the Skywire software.
+* Verification that your nodes are online using [this guide](./online-status-verification).
+* Setup the port-forwarding rules by using the [networking guide](./Networking-guide-(official-router)). It was written for the official Skyminer but you can use it as guidance since the port-forwarding rules specified are universal to the Skywire software.
 
-**Please refer to the [Skywire Manager Web Interface User Guide](manager-web-interface) for using the Skywire software via the web interface.**
+**Please refer to the [Skywire Manager Web Interface User Guide](./manager-web-interface) for using the Skywire software via the web interface.**
 
 ***
 
 ## Installation From Source
-*In case you're trying to install the software on a SBC you are advised to install a Linux distribution of your choice before continuing with this guide. An alternative would be to use our [prepared images](#prepared-images).* 
+*In case you're trying to install the software on a SBC you are advised to install a Linux distribution of your choice before continuing with this guide. An alternative would be to use our prepared images.* 
 
 The following steps were performed on the [Armbian Ubuntu Server](https://dl.armbian.com/orangepiprime/Debian_stretch_next.7z) image but they work on any other Debian distribution as well. It is necessary that you are able to connect to your boards via SSH for performing the installation steps. If you have troubles finding the IP of your board(s) that you are trying to set up, [check out this guide ](./cheatsheet#scan-network) to find the IP address(es).
 
