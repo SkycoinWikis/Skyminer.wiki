@@ -96,7 +96,7 @@ When all the 8 LAN LEDs on Skyminer router are lighted up, all the nodes have bo
 Now you can unplug the Ethernet cable of a non-manager node (Orange Pi Prime with Skybian node image) and connect your computer/laptop to the vacant port in order to manage your nodes in the browser.
 
 #### Next steps:
-* Verification that your nodes are online using [this guide](.online-otatus-oerification).
+* Verification that your nodes are online using [this guide](.online-status-verification).
 * Setup the port-forwarding rules by using the [networking guide](./Networking-guide-(-official-router-)). It was written for the official Skyminer but you can use it as guidance since the port-forwarding rules specified are universal to the Skywire software.
 
 **Please refer to the [Skywire Manager Web Interface User Guide](manager-web-interface) for using the Skywire software via the web interface.**
