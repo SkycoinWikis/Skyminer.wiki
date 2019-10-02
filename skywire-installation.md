@@ -1,17 +1,15 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../..//SkycoinProject/wiki#hardware) » [**SKYMINER**](./) » **SKYWIRE INSTALLATION**
 
-> TODO update links
-
 ## Skywire Installation Guide 
 
-*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to the inability to connect and to potential reflashing. It is very important that there is no IP subnet collision with your existing home router subnet. The default settings of the official images, as well as the router of the Skyminer, are using the 192.168.0.0/24 subnet. Installation from source does not demand certain prevalent network settings.*
+*This guide assumes that you have read and understood the readme.md do every step exactly the way it is described. Misconduct will lead to the inability to connect and to potential reflashing.*
 
 #### Table of Contents
 * [Introduction](#introduction)
 * [Requirements](#requirements)
 * [Installation](#installation)
-    - [Prepared Images](#prepared-images)
+    - [Installation using Skyflash and Skybian](#installation-using-skyflash-and-skybian)
     - [Installation From Source](#installation-from-source)
 * [Troubleshooting](#troubleshooting)
    - [Changing the IP addresses of the prepared images](#changing-the-ip-addresses-of-the-prepared-images)
@@ -35,52 +33,47 @@ The first bootup process of a Skywire node takes some time to finish the initial
 Depending on the installation setup procedure you'd like to follow, different requirements are given.
 
 ### Requirements Prepared Images
-* [balenaEtcher](https://www.balena.io/etcher/) or similar software to flash images on sd cards.
-* orange pi prime or similar board with H5 chip.
+* [Skyflash](https://github.com/skycoin/skyflash) and [Skybian](https://github.com/skycoin/skybian) (Skyflash will download Skybian for you!)
+* Orange Pi Prime or similar board with H5 chip.
 * Micro sd card adapter + sd card reader.
 
 ### Requirements Installation From Source
-* Any computer running a linux distribution.
-   - please refer to our [skywug user forum](https://skywug.net) for installation guides of other OS.
+* Any computer running a Linux distribution.
+* Please refer to our [skywug user forum](https://skywug.net) for installation guides of other OS/DIY guides in general.
 
 ***
 
 # Installation 
 This section covers the installation of Skywire. Two options are being presented, one is using the prepared images, the other one guides you through the installation from source. 
 
-<div align="center"><strong>Do not forget to submit your application using the new <a href="https://whitelist.skycoin.com/">Skywire Whitelisting System</a>.<br> Follow <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System">this guide</a> if you need any help using it.</strong></div>
+<div align="center"><strong>Do not forget to submit your application once you're done using the <a href="https://whitelist.skycoin.com/">Skywire Whitelisting System</a>.<br> Follow <a href="./whitelisting">this guide</a> if you need any help using it.</strong></div><br>
 
-## Prepared Images 
-You can install the Skywire software on any orange pi prime by using the official prepared images. Please note that we have new custom images ([Skybian] (https://github.com/skycoin/skybian)) in the making as well as our own custom flashing software ([Skyflash] (https://github.com/skycoin/skyflash)) that takes care of the respective configurations of the images.
+We are very happy to announce that [Skybian](https://github.com/skycoin/skybian) and [Skyflash](https://github.com/skycoin/skyflash) have now been released and are ready for usage. Anybody that was using the previously used prepared images is advised to reflash & use Skybian. 
 
-The prepared images are yet to be updated and therefore come with the old user interface. You may use this [upgrade script] (https://github.com/skycoin/skywire/tree/master/static/script/upgrade) to update the prepared images or install Skywire from source if you want to work with the new user interface right from the start.
+Skybian is our custom OS built upon Armbian and comes with Skywire and its dependencies preinstalled. It can be used on any Orange Pi Prime and is the preferred way to install Skywire on an official Skyminer. Please use the [Installation from Source](#installation-from-source) section if you do not have an Orange Pi Prime!
 
-First, you need to download the [images] (https://github.com/skycoin/skywire#ip-presetted-system-images), 
-make sure to get all 8 images, each image is prepared to run on a separate orange pi prime.
+Skyflash is our custom flashing & configuration software for adjusting the Skybian image to your needs - it will enable you to use any IP ranges you need and flash the built images on your micro sd cards.
 
-* Unzip the downloaded '<em>tar.gz</em>' files, you'll end up with '<em>.img</em>' file.<br>
-* Unzip one image at a time and rename them (!) to display the node they are representing. By default each images is called ```OrangePiH5_Prime.img``` and you are advised to rename them to:
-   - `manager.img` 
-   - `node1.img`
-   - `node2.img`
-   - `node3.img`
-   - `node4.img`
-   - `node5.img`
-   - `node6.img`
-   - `node7.img`
+You can find the user guide and installation instructions for Skyflash in the [Skyflash User Guide](). Skyflash manages the download of Skybian, you do not have to manually download it manually!
 
-Download [balenaEtcher](https://www.balena.io/etcher/). BalenaEtcher is cross-platform image flashing software that does all the hard work for you.
+## Installation using Skyflash and Skybian
+**This is the preferred way to install Skywire on official Skyminers.**
+First, you need to head over to the [Skyflash User Guide](../../Skywire/wiki/skyflash) and follow the steps to flash your micro sd cards with Skybian. 
 
-Run balenaEtcher as administrator and select the manager image file while the Micro SD disk is inserted into your computer (you need a micro SD card reader/SD card reader + micro SD to SD card adapter) and click on ‘Flash’.
+The default Skybian `root` user password is `skybian`.
 
-<div align="center"><b>Note down which Orange Pi Prime runs which image, this will come in handy in case you'll encounter issues.</b><br>Knowing the position of the images simplifies the troubleshooting process in case you encounter difficulties with your miner.</div><br>
-
-After flashing ended successfully, please eject the Micro SD and insert it into an Orange Pi Prime
-in Skyminer. Repeat this procedure until all of the 8 images are flashed and inserted into the 8 Orange Pi Primes.
+### Official Skyminer Skyflash Settings
+The IP settings you should use as official Skyminer owners are the default settings that Skyflash comes with. Here they are for double-checking:
+- Network gateway: `192.168.0.1` 
+- Network DNS: `1.0.0.1, 1.1.1.1`
+- Manager IP: `192.168.0.2`
+- Node count: `7` (Do not enter 8 here, the manager is not included since it is being built in any case!)
 
 ***
 
-**Once the flashing is done you have two options:**
+After flashing please make sure that Skybian is connected to the currently active discovery server. If not please perform [these steps](https://github.com/Skycoin/skywire/wiki/Testnet-Discovery-Address-Change-Instructions#instructions).
+
+**Once the configuration & flashing of Skybian using Skyflash is done you have two options:**
 * Option 1: connect only the manager and nodes 1-6 to the Skyminer router and use the 8th port for your computer/laptop.
    - By choosing option 1 you won't be able to view all 8 nodes in the manager since one LAN port of the Skyminer router will be used for your computer/laptop to connect to it. You are advised to setup the port-forwarding rules immediately after you're done with this guide.
 * Option 2: use the [networking guide](./Networking-guide-(-official-router-)) to prepare your router to enable access from within your home network via port-forwarding rules.
@@ -100,24 +93,22 @@ Turn on the switch of the Skywire Manager node and wait until its LAN status LED
 After that, turn on the switches of other nodes one by one with a recommended interval of 15 seconds between booting any two nodes.
 When all the 8 LAN LEDs on Skyminer router are lighted up, all the nodes have booted up successfully. 
 
-Now you can unplug the Ethernet cable of a non-manager node (orange pi prime with images of node1-7) and connect your computer/laptop to the vacant port in order to manage your nodes in the browser.
+Now you can unplug the Ethernet cable of a non-manager node (Orange Pi Prime with Skybian node image) and connect your computer/laptop to the vacant port in order to manage your nodes in the browser.
 
 #### Next steps:
-* Verification that your nodes are online using [this guide](./Online-Status-Verification).
+* Verification that your nodes are online using [this guide](.online-otatus-oerification).
 * Setup the port-forwarding rules by using the [networking guide](./Networking-guide-(-official-router-)). It was written for the official Skyminer but you can use it as guidance since the port-forwarding rules specified are universal to the Skywire software.
-* Continue with updating Debian 8 to 9 by [performing these instructions](https://linuxconfig.org/how-to-upgrade-debian-8-jessie-to-debian-9-stretch).
-* Next, you can upgrade your images to include the new manager user interface by [executing the one time upgrade script] (https://github.com/skycoin/skywire/tree/master/static/script/upgrade).
 
-**Please refer to the [Skywire Manager Web Interface User Guide](./Manager-Web-Interface) for using the Skywire software via the web interface.**
+**Please refer to the [Skywire Manager Web Interface User Guide](manager-web-interface) for using the Skywire software via the web interface.**
 
 ***
 
 ## Installation From Source
-*In case you're trying to install the software on a SBC you are advised to install a linux distribution of your choice before continuing with this guide. An alternative would be to use our [prepared images](#prepared-images).* 
+*In case you're trying to install the software on a SBC you are advised to install a Linux distribution of your choice before continuing with this guide. An alternative would be to use our [prepared images](#prepared-images).* 
 
-The following steps were performed on the [Armbian Ubuntu Server](https://dl.armbian.com/orangepiprime/Debian_stretch_next.7z) image but they work on any other debian distribution as well. It is necessary that you are able to connect to your boards via SSH for performing the installation steps. If you have troubles finding the IP of your board(s) that you are trying to set up, [check out this guide ](./Cheatsheet#scan-network) to find the IP address(es).
+The following steps were performed on the [Armbian Ubuntu Server](https://dl.armbian.com/orangepiprime/Debian_stretch_next.7z) image but they work on any other Debian distribution as well. It is necessary that you are able to connect to your boards via SSH for performing the installation steps. If you have troubles finding the IP of your board(s) that you are trying to set up, [check out this guide ](./cheatsheet#scan-network) to find the IP address(es).
 
-Log in via SSH, default password is often times `1234`. 
+Log in via SSH, default password is often `1234`. 
 First, update and upgrade via 
 ```
 sudo apt-get update && sudo apt-get upgrade -y
@@ -173,91 +164,13 @@ cd $GOPATH/src/github.com/skycoin/skywire/cmd
 go install -v ./...
 ```
 
-That's it, the installation of Skywire is finished. Test your installation by running a manager and node process as described in the [readme](https://github.com/skycoin/skywire#run-skywire). Verification steps that your nodes are online are outlined in [this guide](./Online-Status-Verification).
+That's it, the installation of Skywire is finished. Test your installation by running a manager and node process as described in the [readme](https://github.com/skycoin/skywire#run-skywire). Verification steps that your nodes are online are outlined in [this guide](./online-status-verification).
 
-**Please refer to the [Skywire Manager Web Interface User Guide](./Manager-Web-Interface) for using the Skywire software via the web interface.**
+**Please refer to the [Skywire Manager Web Interface User Guide](./manager-web-interface) for using the Skywire software via the web interface.**
 
 ***
 
 ## Troubleshooting
 
 ### Changing the IP addresses of the prepared images 
-
-To do this disconnect any cable going into the WAN port of the skyminer router (or DIY router) and connect your computer to a free LAN port. You need to run the pi's within a 192.168.0.0/24 subnet, otherwise, you won't be able to connect to them. 
-
-Now login to the first pi via SSH or open a [terminal](./Networking-guide-(-official-router-)#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager) in the manager. If you use SSH or Putty you need to specify the IP of the pi itself and not the skyminer router!
-
-You need to edit three files:
-* /etc/network/interfaces.d/eth0
-* /etc/resolv.conf
-* /etc/rebuild.sh
-
-Let's say you want to start with the manager node and change its IP address. Type in a terminal:
-```ssh root@192.168.0.2```
-Type in your password. 
-
-The first thing we need to change is the static IP address to match a different subnet, in this example we'll change it from the 192.168.0.1/24 subnet to the 192.168.1.0/24 subnet. You can replace 192.168.1.0/24 (router IP would be 192.168.1.1) in the following section to the specific subnet you choose to operate in.
-
-Check the existing static ip via 
-```cat /etc/network/interfaces.d/eth0```
-The output will look like this:
-
-![eth0_unchanged](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/eth0_unchanged.png)
-
-As you can see the file contains static IP settings for all 8 images, but only one address is active since all others are commented out ('#' at the beginning of the line). 
-You need to change 3 lines.
-```
-address 192.168.0.2
-gateway 192.168.0.1
-dns-nameservers 192.168.0.1 8.8.8.8
-```
-to
-```
-address 192.168.1.2
-gateway 192.168.1.1
-dns-nameservers 192.168.1.1 8.8.8.8
-```
-Leave the rest as it is, save the changes via 'Ctrl+X' and confirm with yes.
-
-Next, you need to edit the file resolv.conf, located in /etc. To do this, type:
-```
-nano /etc/resolv.conf
-```
-Change 
-```nameserver 192.168.0.1```
-to 
-```nameserver 192.168.1.1```
-
-Safe the changes via 'Ctrl+X' and confirm with yes.
-
-The last file we need to change is the startup script rebuild.sh. 
-Type
-```nano /etc/rebuild.sh```
-
-For the manager the script should look like this:
-```
-cd  /usr/local/skywire/go/bin
-nohup ./manager -web-dir /usr/local/skywire/go/src/github.com/skycoin/skywire/static/skywire-manager > $
-sleep 3
-nohup ./node -connect-manager -manager-address 192.168.1.2:5998 -manager-web 192.168.1.2:8000 -discover$
-cd /
-```
-For nodes 1-7 the script should look like this:
-```
-cd  /usr/local/skywire/go/bin
-#nohup ./manager -web-dir /usr/local/skywire/go/src/github.com/skycoin/skywire/static/skywire-manager > $
-sleep 3
-nohup ./node -connect-manager -manager-address 192.168.1.2:5998 -manager-web 192.168.1.2:8000 -discover$
-cd /
-```
-Safe the changes via 'Ctrl+X' and confirm with yes.
-
-**You need to change all 8 nodes for this to work. The IP addresses of the nodes need to be pairwise distinct**.  
-
-Since the router only has 8 ports and you need one for your laptop you have to change the connected pis at some point. 
-
-After you're done editing all files on all nodes please reboot the pis and the router. Then, while the pis are turned off, connect a LAN cable to the WAN port to the Skyminer router (or DIY router) and set the IP to 192.168.1.1 (or whatever subnet you'd like to use and configured in the steps above). Once that is done disconnect your laptop and reboot the Skyminer router again. 
-
-Proceed with starting the manager first and the other nodes within an interval of ~10 seconds. 
-You should now be able to view the manager via [these instructions](./Networking-guide-(-official-router-)#viewing-the-manager) as if it was running on the default settings.
-
+Simply refer to the [Network Configuration section](../../Skywire/wiki/skyflash#step-2-network-configuration) of the [Skyflash User Guide](../../Skywire/wiki/skyflash) and rebuilt your images with your desired IP addresses
