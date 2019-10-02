@@ -6,13 +6,14 @@
 [Wiring](./wiring)
 ***
 **DIY Skyminer**\
-Raspberry Pi\
-Windows\
-macOS
+[Raspberry Pi](../../Skywire/wiki/node-raspi)\
+[Windows](../../Skywire/wiki/node-windows)\
+[macOS](../../Skywire/wiki/node-macos)\
+Linux
 ***
 **Skyminer OS**\
-Skyflash\
-Skybian
+[Skyflash](../../Skywire/wiki/skyflash))\
+[Skybian](https://github.com/skycoin/skybian)
 *** 
 **Installation, Setup & Backup**\
 [Skywire Installation](./skywire-installation)\
