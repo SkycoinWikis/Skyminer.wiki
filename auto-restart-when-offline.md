@@ -1,5 +1,5 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYMINER**](./) » **AUTO RESTART WHEN OFFLINE**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **AUTO RESTART WHEN OFFLINE**
 
 > TODO update -> not working?
 
@@ -68,11 +68,11 @@ This section explains how to link this guide and the restart guide in the usage 
 
 ### Restart.sh script
 
-First, you need to setup the restart.sh script as it is described in [this guide](https://github.com/skycoin/skywire/wiki/Restart-the-nodes-using-an-automated-script). Make sure it is executable and located in your home directory.
+First, you need to setup the restart.sh script as it is described in [this guide](./auto-restart-node). Make sure it is executable and located in your home directory.
 
 ### RSA key exchange 
 
-*Please _skip this section_ if you performed the [one time upgrade script](https://github.com/skycoin/skywire/tree/master/static/script/upgrade)!*
+*Please _skip this section_ if you performed the [one time upgrade script](https://github.com/SkycoinProject/skywire/tree/master/static/script/upgrade)!*
 
 Next, you need to exchange rsa key pairs from the manager to all secondary nodes. 
 Make sure you an rsa key is present on the manager in `~/.ssh/id_rsa` and if not generate keys via 
