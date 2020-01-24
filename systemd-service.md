@@ -1,8 +1,6 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **SYSTEMD SERVICE**
 
-> TODO update links
-
 # Systemd service setup guide
 
 *This guide assumes that you have read and understood the readme.md and installed Skywire using one of the several guides on this wiki.*
