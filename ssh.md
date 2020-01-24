@@ -36,7 +36,7 @@ The instructions about setting up the necessary port forwarding rule for this to
 
 ## Usage
 
-As previously stated you need to have Skywire running and have access to the manager in your browser. If that is not the case please install Skywire first, you can use guides from our [forum] (https://skywug.net/forum/Forum-Skywire) or use the [official images] (https://github.com/SkycoinProject/skywire/wiki/Skyminer-Skywire-installation-guide).
+As previously stated you need to have Skywire running and have access to the manager in your browser. If that is not the case please install Skywire first, you can use guides from our [forum] (https://skywug.net/forum/Forum-Skywire) or use the [official images](./Skyminer-Skywire-installation-guide).
 
 ### Preparation
 The pi that is used for establishing the connection in the following guide has the local IP 192.168.0.3.
