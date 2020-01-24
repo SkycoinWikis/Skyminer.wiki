@@ -1,5 +1,5 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../..//SkycoinProject/wiki#hardware) » [**SKYMINER**](./) » **SKYWIRE INSTALLATION**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../..//SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **SKYWIRE INSTALLATION**
 
 ## Skywire Installation Guide 
 
@@ -33,7 +33,7 @@ The first bootup process of a Skywire node takes some time to finish the initial
 Depending on the installation setup procedure you'd like to follow, different requirements are given.
 
 ### Requirements Prepared Images
-* [Skyflash](https://github.com/skycoin/skyflash) and [Skybian](https://github.com/skycoin/skybian) (Skyflash will download Skybian for you!)
+* [Skyflash](https://github.com/SkycoinProject/skyflash) and [Skybian](https://github.com/SkycoinProject/skybian) (Skyflash will download Skybian for you!)
 * Orange Pi Prime or similar board with H5 chip.
 * Micro sd card adapter + sd card reader.
 
@@ -48,7 +48,7 @@ This section covers the installation of Skywire. Two options are being presented
 
 <div align="center"><strong>Do not forget to submit your application once you're done using the <a href="https://whitelist.skycoin.com/">Skywire Whitelisting System</a>.<br> Follow <a href="./whitelisting">this guide</a> if you need any help using it.</strong></div><br>
 
-We are very happy to announce that [Skybian](https://github.com/skycoin/skybian) and [Skyflash](https://github.com/skycoin/skyflash) have now been released and are ready for usage. Anybody that was using the previously used prepared images is advised to reflash & use Skybian. 
+We are very happy to announce that [Skybian](https://github.com/SkycoinProject/skybian) and [Skyflash](https://github.com/SkycoinProject/skyflash) have now been released and are ready for usage. Anybody that was using the previously used prepared images is advised to reflash & use Skybian. 
 
 Skybian is our custom OS built upon Armbian and comes with Skywire and its dependencies preinstalled. It can be used on any Orange Pi Prime and is the preferred way to install Skywire on an official Skyminer. Please use the [Installation from Source](#installation-from-source) section if you do not have an Orange Pi Prime!
 
@@ -71,7 +71,7 @@ The IP settings you should use as official Skyminer owners are the default setti
 
 ***
 
-After flashing please make sure that Skybian is connected to the currently active discovery server. If not please perform [these steps](https://github.com/Skycoin/skywire/wiki/Testnet-Discovery-Address-Change-Instructions#instructions).
+After flashing please make sure that Skybian is connected to the currently active discovery server. If not please perform [these steps](https://github.com/SkycoinProject/skywire/wiki/Testnet-Discovery-Address-Change-Instructions#instructions).
 
 **Once the configuration & flashing of Skybian using Skyflash is done you have two options:**
 * Option 1: connect only the manager and nodes 1-6 to the Skyminer router and use the 8th port for your computer/laptop.
@@ -154,17 +154,17 @@ source ~/.bashrc
 #### Install Skywire 
 Download the files from the GitHub repository:
 ```
-mkdir -p $GOPATH/src/github.com/skycoin
-cd $GOPATH/src/github.com/skycoin
-git clone https://github.com/skycoin/skywire.git
+mkdir -p $GOPATH/src/github.com/SkycoinProject
+cd $GOPATH/src/github.com/SkycoinProject
+git clone https://github.com/SkycoinProject/skywire.git
 ```
 Install Skywire using the following commands:
 ```
-cd $GOPATH/src/github.com/skycoin/skywire/cmd
+cd $GOPATH/src/github.com/SkycoinProject/skywire/cmd
 go install -v ./...
 ```
 
-That's it, the installation of Skywire is finished. Test your installation by running a manager and node process as described in the [readme](https://github.com/skycoin/skywire#run-skywire). Verification steps that your nodes are online are outlined in [this guide](./online-status-verification).
+That's it, the installation of Skywire is finished. Test your installation by running a manager and node process as described in the [readme](https://github.com/SkycoinProject/skywire#run-skywire). Verification steps that your nodes are online are outlined in [this guide](./online-status-verification).
 
 **Please refer to the [Skywire Manager Web Interface User Guide](./manager-web-interface) for using the Skywire software via the web interface.**
 
