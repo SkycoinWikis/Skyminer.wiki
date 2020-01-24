@@ -153,7 +153,7 @@ Furthermore you could try to login to the other pi's via SSH, by executing `ssh 
 First you need to install Skywire on the device you want to use for this.
 Go to the [forum](https://skywug.net/forum/Forum-Skywire) to find guides for windows, mac or linux.
 
-Use the commands from github to run the [manager] (https://github.com/SkyconProject/skywire#run-skywire-manager) and host a [node] (https://github.com/SkycoinProject/skywire#run-skywire-node) 
+Use the commands from github to run the [manager] (https://github.com/SkycoinProject/skywire#run-skywire-manager) and host a [node] (https://github.com/SkycoinProject/skywire#run-skywire-node) 
 
 Establish a connection just like explained [above] (https://github.com/SkycoinProject/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node) and note down the port number. It's again ```port 30000``` in this example.
 
