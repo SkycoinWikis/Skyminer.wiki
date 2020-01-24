@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYMINER**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./)
 
 ***
 **Official Skyminer**\
@@ -13,7 +13,7 @@ Linux
 ***
 **Skyminer OS**\
 [Skyflash](../../Skywire/wiki/skyflash))\
-[Skybian](https://github.com/skycoin/skybian)
+[Skybian](https://github.com/SkycoinProject/skybian)
 *** 
 **Installation, Setup & Backup**\
 [Skywire Installation](./skywire-installation)\
