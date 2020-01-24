@@ -1,8 +1,6 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **MANAGER WEB INERFACE**
 
-> **TODO** update links
-
 ## Skywire Manager Web Interface 
 
 <div align="center"><em>This guide assumes that you have read and understood the readme.md and installed Skywire correctly. It also assumes that the Skywire manager and the respective secondary Skywire nodes are operating within the 192.168.0.0/24 subnet as well as that the manager is assigned the IP address 192.168.0.2.</em></div>
