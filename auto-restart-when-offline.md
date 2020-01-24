@@ -1,7 +1,7 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **AUTO RESTART WHEN OFFLINE**
 
-<!--  TODO update -> not working?-->
+> TODO update -> not working?
 
 ### Restart the nodes using an automated script
 
