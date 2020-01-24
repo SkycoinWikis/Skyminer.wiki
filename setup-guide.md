@@ -1,8 +1,6 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **SETUP GUIDE**
 
-> The Links are not updated **TODO**
-
 # Official Skyminer Welcoming
 
 <div align="center">
