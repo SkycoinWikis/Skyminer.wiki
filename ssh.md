@@ -36,7 +36,7 @@ The instructions about setting up the necessary port forwarding rule for this to
 
 ## Usage
 
-As previously stated you need to have Skywire running and have access to the manager in your browser. If that is not the case please install Skywire first, you can use guides from our [forum] (https://skywug.net/forum/Forum-Skywire) or use the [official images](./Skyminer-Skywire-installation-guide).
+As previously stated you need to have Skywire running and have access to the manager in your browser. If that is not the case please install Skywire first, you can use guides from our [forum](https://skywug.net/forum/Forum-Skywire) or use the [official images](./Skyminer-Skywire-installation-guide).
 
 ### Preparation
 The pi that is used for establishing the connection in the following guide has the local IP 192.168.0.3.
@@ -153,9 +153,9 @@ Furthermore you could try to login to the other pi's via SSH, by executing `ssh 
 First you need to install Skywire on the device you want to use for this.
 Go to the [forum](https://skywug.net/forum/Forum-Skywire) to find guides for windows, mac or linux.
 
-Use the commands from github to run the [manager] (https://github.com/SkycoinProject/skywire#run-skywire-manager) and host a [node] (https://github.com/SkycoinProject/skywire#run-skywire-node) 
+Use the commands from github to run the [manager](https://github.com/SkycoinProject/skywire#run-skywire-manager) and host a [node](https://github.com/SkycoinProject/skywire#run-skywire-node) 
 
-Establish a connection just like explained [above] (https://github.com/SkycoinProject/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node) and note down the port number. It's again ```port 30000``` in this example.
+Establish a connection just like explained [above](#connect-via-skywire-ssh-to-another-node) and note down the port number. It's again ```port 30000``` in this example.
 
 The following is described for using the terminal on linux, it can be done [using putty](https://www.digitalocean.com/community/tutorials/how-to-route-web-traffic-securely-without-a-vpn-using-a-socks-tunnel) as well. 
 
