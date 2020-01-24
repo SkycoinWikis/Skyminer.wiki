@@ -1,5 +1,5 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYMINER**](./) » **ONLINE STATUS VERIFICATION**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **ONLINE STATUS VERIFICATION**
 
 #  Online Status Verification User Guide
 
@@ -65,7 +65,7 @@ Next, please click on the node in the list which you want to verify if it is con
 Now please click on 'Settings' (marked in blue in the picture above) to ensure that you are connected to the correct discovery server:
 ![node_discovery_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/discovery.png)
 
-You need to be connected to ```discovery.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243``` to generate uptime relevant to the testnet rewards.
+You need to be connected to ```testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243``` to generate uptime relevant to the testnet rewards.
 
 These are the steps inside the manager to ensure that the settings on the node itself are correct. The next section will describe how to proceed with actually verifying the connection based on the data from the discovery server.
 
@@ -75,7 +75,7 @@ These are the steps inside the manager to ensure that the settings on the node i
 First, you need to copy the public key (marked by the red rectangle) which you want to verify from the manager web-interface:
 ![node_copypaste_pkey.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/node_copypaste_pkey.png)
 
-Open another browser tab and visit http://discovery.skycoin.com:8001:
+Open another browser tab and visit http://testnet.skywire.skycoin.com:8001
 ![discovery_folded.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/discovery_folded.png)
 
 Click on the small 'Show Nodes' (blue rectangle in the picture above) to unfold the list:
@@ -97,7 +97,7 @@ Once that is done, you're finished. Obviously, this is a tedious process so we m
 The total process of manually verifying the connection of your public keys takes a lot of time and gets annoying really quick. The following options provide you with a more convenient way to assure that your nodes are still online & connected to the discovery server.
 
 ## Skywire Whitelisting System
-Please login to the Skywire Whitelisting System to [review your current uptime](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#usage). We are using these uptime measurements to calculate your monthly uptime data.
+Please login to the Skywire Whitelisting System to [review your current uptime](https://github.com/SkycoinProject/skywire/wiki/Skywire-Whitelisting-System#usage). We are using these uptime measurements to calculate your monthly uptime data.
 
 ## Skywirenc.com
 This third party (!) website (https://skywirenc.com) provides you the option to check up on your nodes by bookmarking it after pasting your public keys without much effort. The following example has been made with just one (1) public key but it is possible to do it with as many keys as you want.
@@ -117,7 +117,7 @@ Here, you can see:
 * the uptime of the current calendar month in duration (days, hours)
 * the uninterrupted uptime of your node in the current calendar month (days, hours)
 
-The data is being pulled from discovery.skycoin.net:8001 approximately every 5 minutes. Keep in mind that the data displayed is being reset every month on the 1st!
+The data is being pulled from http://testnet.skywire.skycoin.com:8001 approximately every 5 minutes. Keep in mind that the data displayed is being reset every month on the 1st!
 
 _You can bookmark this URL to quickly check up on your nodes whenever you want to._
 
