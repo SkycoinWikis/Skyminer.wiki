@@ -1,8 +1,6 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **AUTHENTICATION**
 
-> TODO update links
-
 # Skywire Authentication System User Guide
 
 #### Table of Contents
