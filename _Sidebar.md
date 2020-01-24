@@ -12,7 +12,7 @@
 Linux
 ***
 **Skyminer OS**\
-[Skyflash](../../Skywire/wiki/skyflash))\
+[Skyflash](../../Skywire/wiki/skyflash)\
 [Skybian](https://github.com/SkycoinProject/skybian)
 *** 
 **Installation, Setup & Backup**\
