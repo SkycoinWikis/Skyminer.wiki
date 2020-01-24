@@ -1,5 +1,5 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYMINER**](./) » **BACKUP PUBLIC KEYS**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **BACKUP PUBLIC KEYS**
 
 > TODO update links
 
@@ -228,7 +228,7 @@ Open a terminal on the node you want to backup and execute
 ```
 sudo find / -iname .skywire
 ```
-This will return the location of the skywire folder. If you installed all your nodes similarly you can be sure that the location is the same on all your nodes. Use this knowledge to [adjust the .skywire path] (https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys)#adjust-the-script-to-work-with-a-different-location-of-the-skywire-folder)  in the script as needed.
+This will return the location of the skywire folder. If you installed all your nodes similarly you can be sure that the location is the same on all your nodes. Use this knowledge to [adjust the .skywire path] (https://github.com/SkycoinProject/skywire/wiki/Backup-.skywire-folders-(public-keys)#adjust-the-script-to-work-with-a-different-location-of-the-skywire-folder)  in the script as needed.
 
 ### Unable to connect to pi
 If you happen to encounter the error message 
@@ -249,7 +249,7 @@ Make sure to replace `username` and `backup_folder` with the actual username tha
 
 **You have to perform this step on all files that were initially created by systemd services.**
 
-After that's done you should be able to continue with the transfer of the backup files using [Filezilla] (https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys)#download-backup-folders-to-your-computer-using-filezilla).
+After that's done you should be able to continue with the transfer of the backup files using [Filezilla] (https://github.com/SkycoinProject/skywire/wiki/Backup-.skywire-folders-(public-keys)#download-backup-folders-to-your-computer-using-filezilla).
 
 ***
 
@@ -267,7 +267,7 @@ where you have to replace `IP_NODE_1 IP_NODE_2` etc. with the IPs of your nodes.
 Keep in mind that the IPs are starting with your **first node and not with the IP of the manager!**
 
 ### Adjust the script to work with a different user than root
-If the location of the `.skywire` folders is the same and the IPs are the same (if not go [here] (https://github.com/skycoin/skywire/wiki/_new#adjust-the-script-to-work-with-other-ips)) then you have to change the following line:
+If the location of the `.skywire` folders is the same and the IPs are the same (if not go [here] (https://github.com/SkycoinProject/skywire/wiki/_new#adjust-the-script-to-work-with-other-ips)) then you have to change the following line:
 ```
 USERNAME = your_username
 ```
