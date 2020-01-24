@@ -1,8 +1,6 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **CHEATSHEET**
 
-> TODO update links
-
 ## Cheatsheet
 
 The following is just a simple list of 
