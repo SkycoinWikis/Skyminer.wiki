@@ -1,5 +1,5 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYMINER**](./) » **CHEATSHEET**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **CHEATSHEET**
 
 > TODO update links
 
@@ -49,12 +49,12 @@ The output should look something like (this is only an example, the PID might be
 * Manually start the manager process:
 ```
 cd $GOPATH/bin
-./manager -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager
+./manager -web-dir ${GOPATH}/src/github.com/SkycoinProject/skywire/static/skywire-manager
 ```
 * Manually start the manager process and detach it from the terminal session:
 ```
 cd $GOPATH/bin
-nohup ./manager -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager > /dev/null 2>&1 &sleep 3
+nohup ./manager -web-dir ${GOPATH}/src/github.com/SkycoinProject/skywire/static/skywire-manager > /dev/null 2>&1 &sleep 3
 ``` 
 
 #### Node process
@@ -69,12 +69,12 @@ nohup ./manager -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire
 * Manually start the node process:
 ```
 cd $GOPATH/bin
-./node -connect-manager -manager-address 127.0.0.1:5998 -manager-web 127.0.0.1:8000 -discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001
+./node -connect-manager -manager-address 127.0.0.1:5998 -manager-web 127.0.0.1:8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001
 ```
 * Manually start the node process and detach it from the terminal session:
 ```
 cd $GOPATH/bin
-nohup ./node -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001 > /dev/null 2>&1 &
+nohup ./node -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001 > /dev/null 2>&1 &
 ``` 
 
 #### Sockss process
@@ -154,7 +154,7 @@ Basic commands can be found [here](https://www.cheatography.com/davechild/cheat-
 <i>How to delete the public keys in case of an ownership transfer of a Skyminer.</i>
 </div>
 <br/>
-If you purchase a Skyminer from someone else, you are advised to delete the old Public Keys, create new ones and use them to update the miner in your account in the [Skywire Whitelisting System] (https://whitelist.skycoin.net). Miners transfer are explained in this section of the [Skywire Whitelisting System Guide](./Whitelisting#transfer-miner).
+If you purchase a Skyminer from someone else, you are advised to delete the old Public Keys, create new ones and use them to update the miner in your account in the [Skywire Whitelisting System] (https://whitelist.skycoin.com). Miners transfer are explained in this section of the [Skywire Whitelisting System Guide](./Whitelisting#transfer-miner).
 
 The keys.json files which contains the Public Key for the node and/or App Keys are in a hidden directory called `.skywire`.
 
