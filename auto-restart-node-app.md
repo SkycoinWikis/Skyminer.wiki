@@ -1,5 +1,5 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYMINER**](./) » **AUTO RESTART NODE APP**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **AUTO RESTART NODE APP**
 
 *This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described.*
 
