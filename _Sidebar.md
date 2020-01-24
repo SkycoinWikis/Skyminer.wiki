@@ -33,7 +33,7 @@ Linux
 ***
 **Scripts**\
 [Auto-Restart Node](./auto-restart-node)\
-[Auto-Restart Node App](./auto-restart-node-app)\
+[Auto-Restart Node App](./auto-restart-node-app)
 <!-- [Auto-Restart when offline](./auto-restart-when-offline)\ -->
 [Auto-PowerOff](./auto-power-off)\
 [Change startup delay](./change-startup-delay)
