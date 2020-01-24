@@ -1,8 +1,6 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../..//SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **SOCKS5 PROXY**
 
-> TODO update links
-
 # SOCKS5 Proxy
 
 *This guide assumes that you have read and understood the readme.md, downloaded the official images or installed Skywire from source and do every step exactly the way it is described. 
