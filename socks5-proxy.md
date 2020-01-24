@@ -1,5 +1,5 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../..//SkycoinProject/wiki#hardware) » [**SKYMINER**](./) » **SOCKS5 PROXY**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../..//SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **SOCKS5 PROXY**
 
 > TODO update links
 
@@ -107,7 +107,7 @@ First we need to identify your public IP (ipv4) by using [this service](http://w
 
 *Important note: Do **NOT** share your public IP*
 
-Click on the FoxyProxy plugin in your browser and activate the `SkywireSSH` rule you setup [previously] (https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#setup-foxyproxy-settings).
+Click on the FoxyProxy plugin in your browser and activate the `SkywireSSH` rule you setup [previously] (#setup-foxyproxy-settings).
 
 ![Activate](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Activate.png)
 
