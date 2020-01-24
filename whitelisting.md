@@ -1,8 +1,6 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **WHITELISTING**
 
-> TODO update all links !!
-
 # Skywire Whitelisting System User Guide
 
 #### Table of Contents
