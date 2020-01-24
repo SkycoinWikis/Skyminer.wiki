@@ -1,8 +1,6 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **WIRING**
 
-> **TODO** update links
-
 <div align="center"><em>This guide assumes you are following the safety precautions outlined in the assembly manual. These safety precautions are listed in this guide as well for convenience.</em></div>
 
 # Official Skyminer - Wiring
