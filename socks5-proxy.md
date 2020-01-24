@@ -127,7 +127,7 @@ If you are hosting a Skywire node on your own device to access the Skywire netwo
 A requirement is still a running manager and at least 1 node. Connect to another node as it is explained [here] (https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node).
 
 Once the connection is successfully established we need to configure a new FoxyProxy rule.
-You have to follow [these steps] (https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#setup-foxyproxy-settings),
+You have to follow [these steps](#setup-foxyproxy-settings),
 but when you `Add` a new rule, you need to put the following:
 
 ![Empty](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/FoxyProxy_empty_remote.png)
@@ -144,7 +144,7 @@ Should look like this:
 
 ![Settings_locally](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Settings_locally.png)
 
-Once that is done the [usage] (https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#use-the-established-connection-as-a-socks5-proxy) remains the same.
+Once that is done the [usage](#use-the-established-connection-as-a-socks5-proxy) remains the same.
 
 ## Troubleshooting
 
