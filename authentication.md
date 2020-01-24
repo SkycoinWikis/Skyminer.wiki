@@ -1,5 +1,5 @@
 ![Skyminer](../../Images/blob/master/headers/skyminer.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYMINER**](./) » **AUTHENTICATION**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYMINER**](./) » **AUTHENTICATION**
 
 > TODO update links
 
@@ -109,7 +109,7 @@ The Skywire authentication system currently provides you the option to:
 - setup two-factor authentication to increase your account security 
 
 ### Login
-Please visit the Skywire authentication system at [https://auth.skycoin.net] (https://auth.skycoin.net) and enter your credentials: 
+Please visit the Skywire authentication system at [https://auth.skycoin.com] (https://auth.skycoin.com) and enter your credentials: 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_login_form_filled.png"
      alt="The authentication system start page."
@@ -121,7 +121,7 @@ Please visit the Skywire authentication system at [https://auth.skycoin.net] (ht
 
 
 ### Password Change
-To change your user account password please log in to the Skywire authentication system at [https://auth.skycoin.net] (https://auth.skycoin.net) and visit the `Change Password` page by using the menu bar:
+To change your user account password please log in to the Skywire authentication system at [https://auth.skycoin.com] (https://auth.skycoin.net) and visit the `Change Password` page by using the menu bar:
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_menu_bar.png"
      alt="Authentication system menu bar on the left of the screen."
@@ -190,7 +190,7 @@ As always, using a system may result in various difficulties. The following sect
 
 ### Reset Password
 In case you lost or forgot your password you can use the `Reset password` function to recover your password. 
-Please visit the Skywire authentication system at [https://auth.skycoin.net] (https://auth.skycoin.net):
+Please visit the Skywire authentication system at [https://auth.skycoin.com] (https://auth.skycoin.com):
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_reset_password_start_page.png"
      alt="Reset password option on the default start page of the Skywire authentication system."
@@ -272,7 +272,7 @@ It may take a couple minutes until you receive the password reset email, please 
 That's it, your password has been reset. You will be taken back to the login page.
 
 ### Resend Verification Email 
-In case you did not receive the account verification email, you can log in to the Skywire authentication system at [https://auth.skycoin.net] (https://auth.skycoin.net) and resend the verification email: 
+In case you did not receive the account verification email, you can log in to the Skywire authentication system at [https://auth.skycoin.com] (https://auth.skycoin.com) and resend the verification email: 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_unverified.png"
      alt="Resend verification email."
