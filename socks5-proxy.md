@@ -122,7 +122,7 @@ If you're done using the Skywire SOCKS5 proxy, simply disable the proxy in the F
 
 If you are hosting a Skywire node on your own device to access the Skywire network temporarily, you just have to make small adjustments to the steps described above.
 
-A requirement is still a running manager and at least 1 node. Connect to another node as it is explained [here] (https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node).
+A requirement is still a running manager and at least 1 node. Connect to another node as it is explained [here](https://github.com/SkycoinProject/skywire-mainnet/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node).
 
 Once the connection is successfully established we need to configure a new FoxyProxy rule.
 You have to follow [these steps](#setup-foxyproxy-settings),
