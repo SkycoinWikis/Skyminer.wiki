@@ -105,7 +105,7 @@ Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 In order to have the systemd service files we need to pull the latest update from github, so type:
 ```
-cd /root/go/src/github.com/skycoin/skywire/
+cd /root/go/src/github.com/SkycoinProject/skywire-mainnet/
 
 git reset --hard
 
