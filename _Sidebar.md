@@ -54,3 +54,5 @@ Linux
 [Email Support](mailto:support@skycoin.com)
 ***
 [**Social Networks**](./#social-networks)
+***
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/Skyminer/wiki)
