@@ -24,7 +24,7 @@ This guide outlines the necessary steps to add the Skywire software to the syste
 * Stop the current skywire node and manager processes (if they are already running).
 * Disable the currently autostart scripts that you are using (if you are using).
 
-To install skywire check our [Github] (https://github.com/SkycoinProject/skywire) page or use one fo the [DIY Skywire](https://skywug.net/forum/Forum-Skywire) guides.
+To install skywire check our [Github](https://github.com/SkycoinProject/skywire) page or use one fo the [DIY Skywire](https://skywug.net/forum/Forum-Skywire) guides.
 
 If you are already running skywire manager and node processes you'll need to stop them as follow. Follow these steps to to stop the [manager process](./Cheatsheet#manager-process) and to stop the [node process](./Cheatsheet#node-process) here.
 
